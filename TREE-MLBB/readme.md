@@ -24,10 +24,6 @@
 
 ## reflection
 
-Here is a short reflection based on your experience with the lab:
-
-### Reflection on the Tree Data Structure Lab
-
 A tree is significantly more suitable than an array for representing item builds because arrays are linear. While an array can only represent single fixed path, a tree can branched the item build on a real match, where one starting item can lead to several situational choices based on the challenge user face during the match.
 
 implementing the <printAllBuildPaths> method was the helpful part for understanding recursion and backtracking. just by learning how the code go into a branch, prints a complete build, and then get to bottom structure by removing the last item to explore a new path made the behavior of the call stack feel much more tangible. one of the challenge during tracing was keeping track of the trees height and state; it can be mentally taxing to visualize how the program compares multiple branch depths simultaneously to return a single maximum value. however once the recursive logic clicked, it became clear how a few lines of code can navigate an complex decisions.
